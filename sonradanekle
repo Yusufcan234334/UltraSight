@@ -1,0 +1,7 @@
+denenecekler listesi
+self.c3k2 = C3k2(128, 128, n=2)
+
+self.conv5 = siniragi.Conv2d(128, 64, 1)
+self.bugerekliparcami = siniragi.ReLU()
+
+branchhlere girmeden ama convdan çıkıp ortak bir lineara girerek girdiyi küçültme veya global pooling veya fazladan bir conv2d deneyebilirsin
